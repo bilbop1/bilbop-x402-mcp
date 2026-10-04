@@ -417,6 +417,19 @@ export default {
     if (request.method === "GET" && (url.pathname === "/" || url.pathname === "/.well-known/mcp.json")) {
       return json(card(url.origin), 200, { "Cache-Control": "public, max-age=300" });
     }
+    if ((request.method === "GET" || request.method === "HEAD") && (url.pathname === "/.well-known/x402" || url.pathname === "/.well-known/x402.json")) {
+      const doc = {
+        version: 1,
+        description: "Bilbop pay-per-call API. Payment settles on api.bilbop.org, not on this MCP host.",
+        resources: TOOLS.map((tool) => ORIGIN + tool.path),
+        paymentOrigin: ORIGIN,
+        payTo: PAYTO,
+      };
+      if (request.method === "HEAD") {
+        return new Response(null, { status: 200, headers: corsHeaders({ "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=300" }) });
+      }
+      return json(doc, 200, { "Cache-Control": "public, max-age=300" });
+    }
     if (request.method === "GET" && url.pathname === "/health") {
       return json({ ok: true, service: SERVER_NAME, paymentOrigin: ORIGIN }, 200);
     }
