@@ -10,5 +10,10 @@
       "type": "streamable-http",
       "url": "https://bilbop-x402-mcp.watchdogsfreak.workers.dev/mcp"
     }
-  ]
+  ],
+  "repository": {
+    "url": "https://github.com/bilbop1/bilbop-x402-mcp",
+    "source": "github",
+    "id": "1404873952"
+  }
 }
