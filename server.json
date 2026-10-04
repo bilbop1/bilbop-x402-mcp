@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bilbop1/bilbop-x402",
+  "title": "Bilbop x402",
+  "description": "Pay-per-call summarize, Solana data, TTS, and brand feedback via api.bilbop.org.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bilbop-portfolio.pages.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bilbop-x402-mcp.watchdogsfreak.workers.dev/mcp"
+    }
+  ]
+}
