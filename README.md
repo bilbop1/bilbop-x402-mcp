@@ -1,5 +1,7 @@
 # bilbop-x402 MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bilbop1-bilbop-x402-mcp-9d0152c5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bilbop1-bilbop-x402-mcp-9d0152c5)
+
 Stateless [streamable HTTP](https://modelcontextprotocol.io) server for the Bilbop pay-per-call API.
 
 **Endpoint:** `https://bilbop-x402-mcp.watchdogsfreak.workers.dev/mcp`
